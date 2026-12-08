@@ -9,7 +9,7 @@ Com ampla experiência em ferramentas como **Power BI, SQL, Python e SAP**, minh
 ## 🚀 **Sobre Mim**
 - 🔍 Especialista em análise de dados e automação de processos, com foco em custos e logística.  
 - 🛠️ Experiência em projetos de **CAPEX e OPEX**, com entregas dentro do prazo e orçamento.  
-- 📊 Desenvolvimento de dashboards dinâmicos em **Power BI** para monitoramento em tempo real de indicadores estratégicos.  
+- 📊 Desenvolvimento de dashboards dinâmicos em **HTML**, **Power BI** e **Qlik Sense**, para monitoramento em tempo real de indicadores estratégicos.  
 - 🤖 Criação de scripts e automações usando **Python, VBA, SQL e SAP HANA**.  
 - 🌟 Certificações em **Gestão de Projetos, Python e BI**, além de sólida formação em Engenharia de Produção e MBA em Black Belt.  
 
